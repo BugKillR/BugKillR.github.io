@@ -24,7 +24,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/BugKillR/BugKillR.github.io/tree/main/labs/lab07-stacks-queues) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/BugKillR/BugKillR.github.io/tree/main/labs/lab09-sorting) |
 
-> I lick my elbow.
+> 01000111 01010100 01000001 00110110 00100000 01110010 01100101 01101100 01100101 01100001 01110011 01100101 01100100 00100000 01101100 01100101 01110100 01110011 00100000 01000111 01001111 01001111 00100001.
 
 ---
 
